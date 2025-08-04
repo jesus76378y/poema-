@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Amor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Georgia', serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 800px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            margin: 20px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .character-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin: 0 auto 30px;
+            background: linear-gradient(45deg, #ff9a9e, #fecfef);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            animation: pulse 2s infinite;
+            border: 5px solid #fff;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .character-placeholder {
+            font-size: 18px;
+            color: #666;
+            text-align: center;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .poem {
+            font-size: 1.3em;
+            line-height: 1.8;
+            color: #444;
+            margin: 30px 0;
+            font-style: italic;
+            text-align: left;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .poem-line {
+            margin-bottom: 15px;
+            opacity: 0;
+            animation: slideIn 0.8s ease-in-out forwards;
+        }
+
+        .poem-line:nth-child(1) { animation-delay: 0.2s; }
+        .poem-line:nth-child(2) { animation-delay: 0.4s; }
+        .poem-line:nth-child(3) { animation-delay: 0.6s; }
+        .poem-line:nth-child(4) { animation-delay: 0.8s; }
+        .poem-line:nth-child(5) { animation-delay: 1.0s; }
+        .poem-line:nth-child(6) { animation-delay: 1.2s; }
+        .poem-line:nth-child(7) { animation-delay: 1.4s; }
+        .poem-line:nth-child(8) { animation-delay: 1.6s; }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .signature {
+            margin-top: 40px;
+            font-size: 1.2em;
+            color: #666;
+            font-weight: bold;
+        }
+
+        .hearts {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .heart {
+            position: absolute;
+            color: rgba(255, 182, 193, 0.3);
+            font-size: 20px;
+            animation: float 6s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            50% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .anime-style {
+            background: linear-gradient(45deg, #ff6b9d, #c44569);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="hearts">
+        <div class="heart" style="left: 10%; animation-delay: 0s;">♥</div>
+        <div class="heart" style="left: 20%; animation-delay: 1s;">♥</div>
+        <div class="heart" style="left: 30%; animation-delay: 2s;">♥</div>
+        <div class="heart" style="left: 40%; animation-delay: 3s;">♥</div>
+        <div class="heart" style="left: 50%; animation-delay: 4s;">♥</div>
+        <div class="heart" style="left: 60%; animation-delay: 5s;">♥</div>
+        <div class="heart" style="left: 70%; animation-delay: 0.5s;">♥</div>
+        <div class="heart" style="left: 80%; animation-delay: 1.5s;">♥</div>
+        <div class="heart" style="left: 90%; animation-delay: 2.5s;">♥</div>
+    </div>
+
+    <div class="container">
+        <div class="character-image">
+            <div class="character-placeholder">
+                <div class="anime-style">✨ Alya ✨</div>
+                <div style="font-size: 14px; margin-top: 10px;">
+                    "Иногда прячет свои чувства"
+                </div>
+                <div style="font-size: 12px; margin-top: 5px; color: #888;">
+                    (A veces esconde sus sentimientos)
+                </div>
+            </div>
+        </div>
+
+        <h1>Para Mi Amor</h1>
+
+        <div class="poem">
+            <div class="poem-line">En cada amanecer que llega a mí,</div>
+            <div class="poem-line">pienso en tu sonrisa y en tu ser,</div>
+            <div class="poem-line">como Alya que oculta su sentir,</div>
+            <div class="poem-line">mi corazón no puede contener.</div>
+            <div class="poem-line"></div>
+            <div class="poem-line">Eres la luz que ilumina mi día,</div>
+            <div class="poem-line">la melodía que calma mi alma,</div>
+            <div class="poem-line">en tus ojos encuentro la armonía,</div>
+            <div class="poem-line">y en tu amor, mi eterna calma.</div>
+            <div class="poem-line"></div>
+            <div class="poem-line">No necesito ocultar mis sentimientos,</div>
+            <div class="poem-line">como personajes de historias de anime,</div>
+            <div class="poem-line">porque contigo vivo momentos</div>
+            <div class="poem-line">que hacen que mi corazón se anime.</div>
+            <div class="poem-line"></div>
+            <div class="poem-line">Eres mi amor, mi dulce compañía,</div>
+            <div class="poem-line">mi refugio en cada tormenta,</div>
+            <div class="poem-line">y aunque pase cada día,</div>
+            <div class="poem-line">mi amor por ti se incrementa.</div>
+        </div>
+
+        <div class="signature">
+            Con todo mi amor ♥
+        </div>
+    </div>
+
+    <script>
+        // Agregar más corazones dinámicamente
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '♥';
+            heart.className = 'heart';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDelay = Math.random() * 6 + 's';
+            heart.style.fontSize = (Math.random() * 10 + 15) + 'px';
+            document.querySelector('.hearts').appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        setInterval(createHeart, 1000);
+    </script>
+</body>
+</html>
